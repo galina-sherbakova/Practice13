@@ -22,7 +22,7 @@ body {
 
   overflow-x: hidden;
 
-  background: #98FB98;
+  background: #F0FFFF;
 
 }
 
@@ -379,7 +379,7 @@ body {
 
 .container .box .content a:hover {
 
-  background: #98FB98;
+  background: #F0FFFF;
 
   border: 1px solid rgba(255, 0, 88, 0.4);
 
